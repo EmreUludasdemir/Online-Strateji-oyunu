@@ -1,0 +1,36 @@
+{
+  "mcpServers": {
+    "frontier-prisma": {
+      "command": "npx",
+      "args": ["-y", "prisma@6.18.0", "mcp"]
+    },
+    "frontier-postgres": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-postgres",
+        "postgresql://postgres:postgres@localhost:5433/frontier_dominion"
+      ]
+    },
+    "frontier-redis": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@modelcontextprotocol/server-redis",
+        "redis://localhost:6379"
+      ]
+    },
+    "frontier-playwright": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@playwright/mcp@latest",
+        "--headless",
+        "--no-sandbox"
+      ]
+    },
+    "context7": {
+      "url": "https://mcp.context7.com/mcp"
+    }
+  }
+}
