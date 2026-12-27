@@ -1,0 +1,9 @@
+{
+  "install": "bash scripts/env-setup.sh",
+  "terminals": [
+    {
+      "name": "dev (web 5173 + api 3101)",
+      "command": "export PATH=\"$HOME/.local/node24/bin:$PATH\" COREPACK_ENABLE_DOWNLOAD_PROMPT=0 && corepack pnpm dev"
+    }
+  ]
+}
